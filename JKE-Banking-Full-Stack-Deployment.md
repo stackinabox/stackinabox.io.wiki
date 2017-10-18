@@ -1,6 +1,6 @@
 #### Install the JKE Sample
 Open your browser to the [Web Terminal](http://shell.stackinabox.io).  Login as the `demo` user with password `labstack` and execute the following commands:
-````
+```
 docker run --rm stackinabox/demo-jke
 ```
 To deploy and run the demo follow these steps:
